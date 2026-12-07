@@ -64,8 +64,7 @@ body {
 	text-decoration: none;
 }
 
-a { color: #0000cc; }
-.boxcontent a:is(:active, :visited) { color: var(--accent); }
+a { color: var(--accent); }
 
 ::selection {
 	background: var(--accent);
